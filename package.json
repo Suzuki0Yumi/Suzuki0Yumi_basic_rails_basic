@@ -12,5 +12,8 @@
   "scripts": {
     "build": "esbuild app/javascript/*.* --bundle --sourcemap --outdir=app/assets/builds --public-path=assets",
     "build:watch": "esbuild app/javascript/*.* --bundle --sourcemap --outdir=app/assets/builds --public-path=assets --watch"
+  },
+  "devDependencies": {
+    "chokidar-cli": "^3.0.0"
   }
 }

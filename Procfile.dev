@@ -1,2 +1,2 @@
-js: yarn build:watch --poll=100
+js: yarn build:watch
 css: rails dartsass:watch
