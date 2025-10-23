@@ -12,5 +12,6 @@ ja:
         password_confirmation: パスワード確認
       board:
         title: タイトル
-        body: 本文  
+        body: 本文
+        board_image: サムネイル
         
