@@ -1,5 +1,6 @@
 ja:
   defaults:
+    post: 投稿
     flash_message:
       created: "%{item}を作成しました"
       not_created: "%{item}を作成出来ませんでした"
@@ -40,5 +41,7 @@ ja:
       failure: ユーザー登録に失敗しました
   boards:
     new:
-      title: 掲示板作成    
-      
+      title: 掲示板作成   
+    show:
+      title: 掲示板詳細   
+  
