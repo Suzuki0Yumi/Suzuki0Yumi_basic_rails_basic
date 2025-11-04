@@ -2,7 +2,6 @@ class BoardsController < ApplicationController
   def index
     @boards = Board.includes(:user)
     @boards = Board.order(created_at: :desc).page(params[:page]).per(20)
-
   end
 
   def new
