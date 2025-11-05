@@ -1,7 +1,7 @@
 class BoardsController < ApplicationController
   def index
-    @q = Board.ransack(params[:q]) 
-    @boards = @q.result(distinct: true) .includes(:user) .order(created_at: :desc) .page(params[:page]).per(20) 
+    @q = Board.ransack(params[:q])
+    @boards = @q.result(distinct: true).includes(:user).order(created_at: :desc).page(params[:page]).per(20)
   end
 
   def new
@@ -46,7 +46,7 @@ class BoardsController < ApplicationController
 
   def bookmarks
     @q = current_user.bookmark_boards.ransack(params[:q])
-    @bookmark_boards = @q.result(distinct: true).includes(:user) .order(created_at: :desc) .page(params[:page]).per(20)
+    @bookmark_boards = @q.result(distinct: true).includes(:user).order(created_at: :desc).page(params[:page]).per(20)
   end
 
   private
