@@ -9,6 +9,7 @@ ja:
         email: メールアドレス
         last_name: 姓
         first_name: 名
+        avatar: アバター
         password: パスワード
         password_confirmation: パスワード確認
       board:
@@ -17,4 +18,14 @@ ja:
         board_image: サムネイル
       comment:
         body: コメント
-        
+  errors:
+    models:
+      user:
+        attributes:
+          email:
+            blank: "メールアドレスを入力してください"
+          last_name:
+            blank: "姓を入力してください"
+          first_name:
+            blank: "名を入力してください"
+            

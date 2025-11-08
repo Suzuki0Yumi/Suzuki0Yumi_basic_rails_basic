@@ -3,6 +3,7 @@ ja:
     create: 作成
     post: 投稿
     search_word: 検索ワード
+    edit: 編集
     delete_confirm: 削除しますか？
     flash_message:
       created: "%{item}を作成しました"
@@ -61,5 +62,13 @@ ja:
     create:
       success: ブックマークしました
     destroy:
-      success: ブックマークを外しました    
+      success: ブックマークを外しました
+  profiles:
+    show:
+      title: プロフィール
+    edit:
+      title: プロフィール編集 
+    update:
+      success: ユーザーを更新しました
+      failure: ユーザーを更新出来ませんでした
   
