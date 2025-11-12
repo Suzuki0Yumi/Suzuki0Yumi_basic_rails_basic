@@ -88,3 +88,5 @@ gem 'kaminari', '1.2.2'
 gem 'bootstrap5-kaminari-views'
 
 gem 'ransack', '3.2.1'
+gem 'letter_opener_web', '2.0.0'
+gem 'config', '4.0.0'
