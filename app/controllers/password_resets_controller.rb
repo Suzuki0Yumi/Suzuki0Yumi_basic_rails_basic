@@ -4,9 +4,9 @@ class PasswordResetsController < ApplicationController
     @user = User.new
   end
 
-  def create 
-    @user = User.find_by_email(params[:email])
-    @user.deliver_reset_password_instructions! if @user
+  def create
+    @user = User.find_by(email: params[:email])
+    @user&.deliver_reset_password_instructions!
     redirect_to(root_path, notice: t('.success'))
   end
 
@@ -25,7 +25,7 @@ class PasswordResetsController < ApplicationController
     end
     @user.password_confirmation = params[:user][:password_confirmation]
     if @user.change_password(params[:user][:password])
-      redirect_to login_path, notice:t('.success')
+      redirect_to login_path, notice: t('.success')
     else
       render :edit
     end

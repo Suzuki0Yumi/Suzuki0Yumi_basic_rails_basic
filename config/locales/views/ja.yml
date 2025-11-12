@@ -82,4 +82,7 @@ ja:
       success: パスワードリセット手順を送信しました
     update:
       success: パスワードを変更しました
+  user_mailer:
+      reset_password:
+        subject: パスワードリセット
   
