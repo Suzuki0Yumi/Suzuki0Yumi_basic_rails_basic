@@ -1,9 +1,9 @@
 class Admin::BoardsController < Admin::BaseController
   def index
     if params[:q] && params[:q][:created_at_lteq].present?
-     params[:q][:created_at_lteq] = params[:q][:created_at_lteq].to_date.end_of_day
+      params[:q][:created_at_lteq] = params[:q][:created_at_lteq].to_date.end_of_day
     end
-    @q =Board.ransack(params[:q])
+    @q = Board.ransack(params[:q])
     @boards = @q.result.page(params[:page])
   end
 
@@ -30,8 +30,9 @@ class Admin::BoardsController < Admin::BaseController
     @board.destroy
     redirect_to admin_boards_path, success: t('defaults.flash_message.deleted', item: Board.model_name.human), status: :see_other
   end
-    
+  
   private
+  
   def board_params
     params.require(:board).permit(:title, :body, :board_image, :board_image_cache)
   end
