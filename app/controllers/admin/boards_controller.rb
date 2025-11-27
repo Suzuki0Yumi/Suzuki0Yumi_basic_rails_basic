@@ -30,9 +30,9 @@ class Admin::BoardsController < Admin::BaseController
     @board.destroy
     redirect_to admin_boards_path, success: t('defaults.flash_message.deleted', item: Board.model_name.human), status: :see_other
   end
-  
+
   private
-  
+
   def board_params
     params.require(:board).permit(:title, :body, :board_image, :board_image_cache)
   end
