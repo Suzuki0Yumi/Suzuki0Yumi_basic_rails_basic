@@ -1,0 +1,18 @@
+<%= search_form_for @q, url: admin_boards_path, method: :get do |f| %>
+  <div class="row">
+    <div class="d-flex align-items-center justify-content-center">
+      <div class="d-inline me-3">
+        <%= f.search_field :title_or_body_cont, class: 'form-control', placeholder: t('defaults.search_word') %>
+      </div>
+      <div class="col-auto me-3">
+        <%= f.label :created_at_gteq, '日付(from)' %>
+        <%= f.date_field :created_at_gteq, class: 'form-control' %>
+      </div>
+      <div class="col-auto me-3">
+        <%= f.label :created_at_lteq, '日付(to)' %>
+        <%= f.date_field :created_at_lteq, id: 'q_created_at_lteq_end_of_day', class: 'form-control' %>
+      </div>
+        <%= f.submit class: 'btn btn-primary' %>
+    </div>
+  </div>
+<% end %>
